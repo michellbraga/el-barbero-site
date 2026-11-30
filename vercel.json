@@ -4,8 +4,7 @@
     {
       "source": "/index.html",
       "destination": "/",
-      "statusCode": 301,
-      "preserveQueryParams": true
+      "statusCode": 301
     }
   ]
 }
